@@ -39,7 +39,7 @@ full source for both arm64 and amd64 stubs are included in this repo. feel free 
 
 ## features:
 
-**community edition-v1.5:**
+**community edition-v1.5.1:**
 * improved xor algorithm
 * hash-based import lookups
 * native ARM64 support
@@ -67,14 +67,15 @@ spec-files are supported however this is an experimental feature. submit an issu
   <img align="center" width="1000" height="100%" src="img/ad.png" alt="obsidian logo">
 </a>
 
-## obsidian pro:
-<a href="https://obsidian.st/"><img alt="Static Badge" src="https://img.shields.io/badge/available%20now-indigo"></a>
+## obsidian pro and enterprise:
 
-obsidian pro is an upgraded version of obsidian community edition with SPECK encryption, aPlib compression, and anti-debugging syscalls. it is licensed using open-source obsidian [keykeeper](https://github.com/vertigo6622/obsidian-keykeeper) which sits behind a clearnet-to-tor proxy, enabling anonymous license management. pro edition was recently updated to version 1.1 which includes pyinstaller support among other improvements.
+in addition to community edition, we also sell two more versions of obsidian with upgraded features. **obsidian pro** is our cli tool for pen-testers and cybersecurity enthusiasts, it enables your program to run in almost any environment while preventing easy analysis and automated unpacking. 
+
+**obsidian enterprise** is our most advanced packing tool. it is designed for commercial software protection in the context of proprietary software or games and comes equipped with **obsidian veil**, our highly specialized in-memory encryption module. the **veil** is designed to not only encrypt all data in memory but also constantly checks that no foreign process has attached to the protected process, instantly causing a fatal crash if dumping/debugging is attempted. all of this comes bundled with a graphical user interface. **enterprise** also allows full license management as well as packing files directly from the web UI.
 
 **where to find:**
 <p> 
-  <a href="https://obsidian.st" target="_blank">clearnet</a> • <a href="http://obsidiand244wsh2jnmqvnim2becs73dims5wc5hzse3o5ywvw6ryoyd.onion/" target="_blank">tor</a> • <a href="http://obsidian.i2p/?i2paddresshelper=edexepj4bnni4ct5otbivq73tjmyontztz5qa56qrni2rdldh4rq.b32.i2p" target="_blank">i2p</a>
+  <a href="https://obsidian.st" target="_blank">clearnet</a> • <a href="http://obsidiand244wsh2jnmqvnim2becs73dims5wc5hzse3o5ywvw6ryoyd.onion/" target="_blank">tor</a>
 </p>
 
 **pro edition features:**
@@ -86,21 +87,15 @@ obsidian pro is an upgraded version of obsidian community edition with SPECK enc
 * extensive syscall anti-debug (--ultra)
 * anti-sandbox
 * hmac integrity checks
-* [ollvm-22](https://github.com/vertigo6622/ollvm-22) obfuscated
 
----
-
-## coming soon:
-
-**commercial edition(Q4 2026):**
-* Rust-based GUI
+**enterprise edition features:**
+* all of pro edition features
+* intuitive GUI application
+* license management web UI
 * in-memory encryption (veil)
-* per-page encryption keys
-* digital rights management
 * free trials with time/execution limits
-* cryptographic hardware binding
+* geoblocking, hardware ID binding
 * online key provisioning
-* Pyinstaller support
 
 ## usage:
 `.\obsidian.ce.universal.exe program.exe packed.exe`
