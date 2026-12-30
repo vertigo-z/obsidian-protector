@@ -82,7 +82,7 @@ in addition to community edition, we also sell two more versions of obsidian wit
 
 * SPECK 128/128 CTR encryption
 * aPlib compression (--compress)
-* advanced heuristic reduction (--stealth)
+* heuristic reduction mode (--stealth)
 * low-entropy output mode (--low-entropy)
 * full pyinstaller support
 * resource encryption
