@@ -78,26 +78,25 @@ in addition to community edition, we also sell two more versions of obsidian wit
   <a href="https://obsidian.st" target="_blank">clearnet</a> • <a href="http://obsidiand244wsh2jnmqvnim2becs73dims5wc5hzse3o5ywvw6ryoyd.onion/" target="_blank">tor</a>
 </p>
 
-**pro edition features:**
-
-* SPECK 128/128 CTR encryption
-* aPlib compression (--compress)
-* heuristic reduction mode (--stealth)
-* low-entropy output mode (--low-entropy)
-* full pyinstaller support
-* resource encryption
-* extensive syscall anti-debug (--ultra)
-* anti-sandbox
-* hmac integrity checks
-
-**enterprise edition features:**
-* all of pro edition features
-* intuitive GUI application
-* license management web UI
-* in-memory encryption (veil)
-* free trials with time/execution limits
-* geoblocking, hardware ID binding
-* online key provisioning
+**comparison table:**
+<table width="1000">
+  <tr><th>feature</th><th>community</th><th>pro</th><th>enterprise</th></tr>
+  <tr><td>interface</td><td>command line (cli)</td><td>command line (cli)</td><td>graphical (gui)</td></tr>
+  <tr><td>encryption</td><td>xorshift64+</td><td>speck128/128</td><td>speck128/128</td></tr>
+  <tr><td>stub integrity checks</td><td>&#10007;</td><td>&#10003;</td><td>&#10003;</td></tr>
+  <tr><td>compression</td><td>&#10007;</td><td>&#10003;</td><td>&#10003;</td></tr>
+  <tr><td>anti-debug</td><td>&#10007;</td><td>&#10003;</td><td>&#10003;</td></tr>
+  <tr><td>anti-heuristics</td><td>&#10007;</td><td>&#10003;</td><td>&#10003;</td></tr>
+  <tr><td>in-memory encryption (veil)</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
+  <tr><td>protection profiles</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
+  <tr><td>high-dpi support for gui programs</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
+  <tr><td>custom error messages</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
+  <tr><td>custom icons</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
+  <tr><td>free trials</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
+  <tr><td>registration / license terms</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
+  <tr><td>hardware lock</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
+  <tr><td>python programs</td><td>&#10003;</td><td>&#10003;</td><td>&#10003;</td></tr>
+</table>
 
 ## usage:
 `.\obsidian.ce.universal.exe program.exe packed.exe`
