@@ -88,6 +88,7 @@ in addition to community edition, we also sell two more versions of obsidian wit
   <tr><td>anti-debug</td><td>&#10007;</td><td>&#10003;</td><td>&#10003;</td></tr>
   <tr><td>anti-heuristics</td><td>&#10007;</td><td>&#10003;</td><td>&#10003;</td></tr>
   <tr><td>in-memory encryption (veil)</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
+  <tr><td>virtualized instruction set</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
   <tr><td>protection profiles</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
   <tr><td>high-dpi support for gui programs</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
   <tr><td>custom error messages</td><td>&#10007;</td><td>&#10007;</td><td>&#10003;</td></tr>
